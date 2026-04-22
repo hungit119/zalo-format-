@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm --version)",
+      "Bash(command -v nvm)",
+      "Read(//opt/homebrew/Cellar/nvm/0.40.2/libexec/**)"
+    ]
+  }
+}
